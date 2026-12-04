@@ -134,11 +134,14 @@ Nosso propósito é simplificar processos, automatizar operações e transformar
 
 ## 📈 Contribution Graph
 
-<div align="center">
-  <a href="https://github.com/gustavoorelio">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gustavoorelio&theme=github-dark&hide_border=true&area=true" alt="GitHub Contribution Graph"/>
-  </a>
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gustavoorelio/gustavoorelio/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gustavoorelio/gustavoorelio/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub Contributions" src="https://raw.githubusercontent.com/gustavoorelio/gustavoorelio/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
+
 
 ---
 
